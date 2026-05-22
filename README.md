@@ -153,4 +153,4 @@ Esto demuestra cómo un LLM local puede integrarse a cualquier flujo de software
 
 ## Autor
 
-Proyecto académico — 2026.
+Juan Camilo Barranco Tejada
